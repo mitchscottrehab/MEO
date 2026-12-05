@@ -1528,3 +1528,9 @@ body.site-theme .home-next a:hover::after{transform:translateX(5px)}
 .sol-single .pc .pc-body > p:not(.pc-where){font-size:.9rem;margin-bottom:14px}
 @media (max-width:900px){.sol-grid{grid-template-columns:1fr;max-width:460px}.sol-grid > .pc-feature{aspect-ratio:4/5;min-height:0}.sol-single .pc{aspect-ratio:4/3;min-height:0}}
 .sol-single .pc::after{background:linear-gradient(180deg,rgba(10,10,10,.25) 0%,rgba(10,10,10,.7) 45%,rgba(10,10,10,.92) 100%)}
+/* Momentum: Mitch photo, centred crop and wider text (5 Dec 2026) */
+@media (min-width:761px){
+.vsl-mitch-grid{grid-template-columns:minmax(260px,380px) 1fr;max-width:1140px;gap:64px;align-items:start}
+.vsl-mitch-photo{display:block;position:sticky;top:96px}
+.vsl-mitch-photo img{aspect-ratio:4/5;height:auto;flex:none;object-position:50% 30%}
+}
