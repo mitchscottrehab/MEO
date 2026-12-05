@@ -1534,3 +1534,5 @@ body.site-theme .home-next a:hover::after{transform:translateX(5px)}
 .vsl-mitch-photo{display:block;position:sticky;top:96px}
 .vsl-mitch-photo img{aspect-ratio:4/5;height:auto;flex:none;object-position:50% 30%}
 }
+@media (min-width:761px){.vsl-fam-end{display:block}}
+@media (min-width:900px){.vsl-familiar .vsl-wrap{max-width:860px}}
