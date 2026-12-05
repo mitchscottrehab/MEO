@@ -234,7 +234,13 @@
       .then(function (r) { return r.json(); })
       .then(function (res) {
         if (!res.success) throw new Error('failed');
-        if (window.fbq) { fbq('track', 'Lead'); }
+        var meoEventId = 'lead-' + Date.now() + '-' + Math.random().toString(36).slice(2, 10);
+        if (window.fbq) { fbq('track', 'Lead', {}, { eventID: meoEventId }); }
+        try {
+          var ck = function (n) { var m = document.cookie.match('(?:^|; )' + n + '=([^;]*)'); return m ? decodeURIComponent(m[1]) : ''; };
+          fetch('/api/lead', { method: 'POST', keepalive: true, headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ event_id: meoEventId, url: location.href, fbp: ck('_fbp'), fbc: ck('_fbc') }) }).catch(function () {});
+        } catch (e) {}
         render('done');
       })
       .catch(function () {

@@ -1,0 +1,12 @@
+{
+  // MEO website: static pages plus one small endpoint (/api/lead) that sends
+  // the questionnaire Lead event to Meta's Conversions API. No answers are sent.
+  "name": "meo",
+  "main": "worker.js",
+  "compatibility_date": "2025-06-01",
+  "assets": {
+    "directory": ".",
+    "binding": "ASSETS",
+    "run_worker_first": ["/api/*"]
+  }
+}
