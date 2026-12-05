@@ -1537,3 +1537,4 @@ body.site-theme .home-next a:hover::after{transform:translateX(5px)}
 @media (min-width:761px){.vsl-fam-end{display:block}}
 @media (min-width:900px){.vsl-familiar .vsl-wrap{max-width:860px}}
 @media (min-width:761px){.vsl-noreviews .vsl-wrap{max-width:900px}.vsl-noreviews .vsl-h2s{white-space:nowrap}.vsl-noreviews p{max-width:640px}}
+.vsl-price-cta{text-align:center;margin-top:40px}.vsl-price-note{font-size:.85rem;color:var(--moss);margin:12px auto 0;max-width:none}
