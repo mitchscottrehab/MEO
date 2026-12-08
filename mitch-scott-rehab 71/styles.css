@@ -1539,3 +1539,6 @@ body.site-theme .home-next a:hover::after{transform:translateX(5px)}
 @media (min-width:761px){.vsl-noreviews .vsl-wrap{max-width:900px}.vsl-noreviews .vsl-h2s{white-space:nowrap}.vsl-noreviews p{max-width:640px}}
 .vsl-price-cta{text-align:center;margin-top:40px}.vsl-price-note{font-size:.85rem;color:var(--moss);margin:12px auto 0;max-width:none}
 .vsl-program{padding-bottom:36px}.vsl-def{padding-top:32px}
+.sol-grid .pc-feature .pc-link{white-space:nowrap}@media (max-width:420px){.sol-grid .pc-feature .pc-link{font-size:.88rem;padding:11px 16px}}
+@media (max-width:350px){.sol-grid .pc-feature .pc-link{font-size:.8rem;padding:10px 13px}}
+@media (max-width:350px){.sol-grid .pc-feature .pc-body{padding-left:18px;padding-right:18px}.sol-grid .pc-feature .pc-link{font-size:.76rem;padding:10px 12px;gap:6px}}
