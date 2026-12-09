@@ -8,7 +8,7 @@
   window.meoCountryOptions = function () {
     return CC.map(function (c, i) { return '<option value="' + c[1] + '"' + (i === 0 ? ' selected' : '') + '>' + c[0] + ' +' + c[1] + '</option>'; }).join('');
   };
-  window.MEO_CONSENT = 'Yes, send me the free Comeback Blueprint. I’m happy for Mitch to contact me by phone, text or email about my injury and how MEO might help.';
+  window.MEO_CONSENT = 'Yes, send me the free Comeback Blueprint. I understand that getting it means Mitch will contact me by phone, text or email about my injury and how MEO might help, and that I can ask him to stop at any time.';
   window.meoConsentHTML = function () { return window.MEO_CONSENT.replace(/&/g, '&amp;').replace(/</g, '&lt;'); };
   /* Returns an error message, or '' when the form is OK (and fills the hidden full phone number). */
   window.meoBpCheck = function (f) {
