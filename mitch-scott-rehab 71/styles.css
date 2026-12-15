@@ -1542,3 +1542,12 @@ body.site-theme .home-next a:hover::after{transform:translateX(5px)}
 .sol-grid .pc-feature .pc-link{white-space:nowrap}@media (max-width:420px){.sol-grid .pc-feature .pc-link{font-size:.88rem;padding:11px 16px}}
 @media (max-width:350px){.sol-grid .pc-feature .pc-link{font-size:.8rem;padding:10px 13px}}
 @media (max-width:350px){.sol-grid .pc-feature .pc-body{padding-left:18px;padding-right:18px}.sol-grid .pc-feature .pc-link{font-size:.76rem;padding:10px 12px;gap:6px}}
+/* Momentum: wider Built section, grouped price tiles (15 Dec 2026) */
+.vsl-built{max-width:none}
+.vsl-built p,.vsl-built .vsl-built-who{max-width:none}
+.mom-tile .tile-sub{margin-bottom:18px;min-height:0}
+.mom-tile .price-amount{margin-bottom:2px}
+.mom-tile .price-plan{margin:0 0 6px}
+.mom-tile .price-duration{min-height:0;margin-bottom:0}
+.mom-tile .tile-fits{margin:18px 0 0;padding-top:18px;border-top:1px solid var(--line)}
+.pricing-grid .price-tile.mom-tile .tile-sub{min-height:0;margin-bottom:18px}.pricing-grid .price-tile.mom-tile .price-duration{min-height:0}
