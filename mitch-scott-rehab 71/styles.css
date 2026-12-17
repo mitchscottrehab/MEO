@@ -1574,3 +1574,5 @@ body.site-theme .home-next a:hover::after{transform:translateX(5px)}
 .sol-single .pc.sol-one .pc-link{background:transparent;color:#fff;border:1.5px solid #fff}
 .sol-single .pc.sol-one:hover .pc-link{background:#fff;color:#0A0A0A}
 @media (max-width:900px){.pc.sol-mom{min-height:0;aspect-ratio:4/5}.pc.sol-mom .pc-body{padding:28px}.sol-head{margin-bottom:24px}.sol-single .pc.sol-one{aspect-ratio:auto;min-height:220px}}
+/* AUD label on Momentum prices */
+.price-amount .num .cur{font-family:var(--mono);font-size:0.8rem;font-weight:600;letter-spacing:.06em;color:var(--moss);margin-left:5px;vertical-align:super}
