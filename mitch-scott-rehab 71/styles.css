@@ -1576,3 +1576,6 @@ body.site-theme .home-next a:hover::after{transform:translateX(5px)}
 @media (max-width:900px){.pc.sol-mom{min-height:0;aspect-ratio:4/5}.pc.sol-mom .pc-body{padding:28px}.sol-head{margin-bottom:24px}.sol-single .pc.sol-one{aspect-ratio:auto;min-height:220px}}
 /* AUD label on Momentum prices */
 .price-amount .num .cur{font-family:var(--mono);font-size:0.8rem;font-weight:600;letter-spacing:.06em;color:var(--moss);margin-left:5px;vertical-align:super}
+/* Momentum hero: 12-week badge */
+.wrap p.vsl-weeks{margin:6px auto 22px;text-align:center}
+.vsl-weeks span{display:inline-block;font-family:var(--mono);font-size:.82rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:#fff;border:1.5px solid var(--vivid,#f2552c);background:rgba(242,85,44,.16);padding:8px 16px;border-radius:999px}
