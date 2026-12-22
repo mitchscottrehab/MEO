@@ -241,6 +241,11 @@
           fetch('/api/lead', { method: 'POST', keepalive: true, headers: { 'Content-Type': 'application/json' },
             body: JSON.stringify({ event_id: meoEventId, url: location.href, fbp: ck('_fbp'), fbc: ck('_fbc') }) }).catch(function () {});
         } catch (e) {}
+        // Also record the enquiry in the practice's own tracker: first name, phone, email and the page only, never the answers.
+        try {
+          fetch('/api/enquiry', { method: 'POST', keepalive: true, headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ name: name, phone: phone, email: email, page: PAGE }) }).catch(function () {});
+        } catch (e) {}
         render('done');
       })
       .catch(function () {
