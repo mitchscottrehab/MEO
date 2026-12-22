@@ -147,8 +147,8 @@
     },
     done: function () {
       return '<div class="mf-done"><div class="mf-tick" aria-hidden="true">&#10003;</div>'
-        + '<h2 id="mfT" tabindex="-1">Got it.</h2><p class="mf-s">I&rsquo;ll be in touch, usually the same day.</p>'
-        + '<button type="button" class="mf-go ghost" data-close="1">' + (host ? 'Start again' : 'Back to the site') + '</button></div>';
+        + '<h2 id="mfT" tabindex="-1">You&rsquo;re in motion' + (A.name ? ', ' + esc(A.name.split(' ')[0]) : '') + '.</h2><p class="mf-s">I read every one myself. You&rsquo;ll hear from me, usually the same day.</p>'
+        + (host ? '<a class="mf-go ghost" href="/the-comeback-blueprint">Read the Comeback Blueprint &rarr;</a>' : '<button type="button" class="mf-go ghost" data-close="1">Back to the site</button>') + '</div>';
     }
   };
 
